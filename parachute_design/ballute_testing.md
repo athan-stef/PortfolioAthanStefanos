@@ -270,6 +270,8 @@ $$
 L = \frac{100}{(1.5)(xx)(3.85)} = 
 $$
 
-This is a throwaway sentence, I know that number up there is gonna be so small, I just can't prove it yet! Once I finish some thread testing this sentence will dissapear, for now the polyester webbing will take some nice looking dimensions that I know will exceed the required strength. Below is a diagram of what the entire attachment system will look like. 
+This is a throwaway sentence, I know that number up there is gonna be so small, I just can't prove it yet! Once I finish some thread testing this sentence will dissapear, for now the polyester webbing will take some nice looking dimensions that I know will exceed the required strength.
+
+*PENDING*
   
 
