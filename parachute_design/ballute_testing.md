@@ -264,7 +264,7 @@ $$
 F_{seam} = k \times F_{thread} \times \omega \times L
 $$
 
-Where $F_{seam}$ is seam strength per 10 mm, $k$ is the 301 lockstitch factor of 1.5, $F_{thread}$ is the thread breaking strength, and $\omega$ is stitches per 10 mm, and L is the stitch length. The ballute will experience a drag force of 481.9 N (49.1 kg). This paired with a high factor of safety of 2.5 will result in a required strength of 100 N per shroud line attachment. With a xx N polyester thread, and a 2.6 mm stitch length the required total length of stitches per attachment must be...
+Where $F_{seam}$ is seam strength per 10 mm, $k$ is the 301 lockstitch factor of 1.5, $F_{thread}$ is the thread breaking strength, $\omega$ is stitches per 10 mm, and L is the stitch length. The ballute will experience a drag force of 481.9 N (49.1 kg). This paired with a high factor of safety of 2.5 will result in a required strength of 100 N per shroud line attachment. With a xx N polyester thread, and a 2.6 mm stitch length the required total length of stitches per attachment must be...
 
 $$
 L = \frac{100}{(1.5)(xx)(3.85)} = 
