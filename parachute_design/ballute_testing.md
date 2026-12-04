@@ -14,6 +14,7 @@ As of 21/11/2026 the following has been completed.
 - Design revised to improve airflow
 - Fabric acquired and cut
 - Vent holes hemmed
+- Lower gores sewn
 
 For those that are curious, read onward!
 
