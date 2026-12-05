@@ -257,7 +257,7 @@ All longitudinal seams between gores will be [flat felled seams](https://www.sea
 
 <img src="lower_gore_seam.jpg" alt="Flat Felled Seam" height="400">
 
-This seam was selected because it is a 4 layered seam that encases both raw edges, this makes it quite strong, with seam efficiencies of 90-100%. With tex 40 thread this seam is practically indestructible under my own strength, when the sewing thread has a breaking strength of only 12 N! Seams are cool!
+This seam was selected because it is a 4 layered seam that encases both raw edges, this makes it quite strong. It's not abnormal for these seams to be stronger than the surrounding fabric, which makes them ideal for parachutes. With tex 40 thread this seam is practically indestructible under my own strength, seams are cool!
 
 <img src="seam_rip.jpg" alt="Seam strength test" height="400">
 
