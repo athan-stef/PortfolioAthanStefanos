@@ -259,7 +259,7 @@ All longitudinal seams between gores will be [flat felled seams](https://www.sea
 
 This seam was selected because it is a 4 layered seam that encases both raw edges, this makes it quite strong, with seam efficiencies of 90-100%. With tex 40 thread this seam is practically indestructible under my own strength, when the sewing thread has a breaking strength of only 12 N! Seams are cool!
 
-<img src="seam_strip.jpg" alt="Seam strength test" height="400">
+<img src="seam_rip.jpg" alt="Seam strength test" height="400">
 
 ## Shroud Line Attachment
 12 shroud lines need to attach to the parachute for this design. Hollow braided 1.6 mm dyneema line will be used.
