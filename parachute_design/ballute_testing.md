@@ -253,7 +253,10 @@ This design change makes the upper gore a continuous fabric piece that transitio
 This section will document the manufacturing methods used to construct the ballute.
 
 ## Seams
-All longitudinal seams between gores will be [flat felled seams](https://www.seamwork.com/sewing-tutorials/sewing-flat-felled-seams). All seams where this is not possible will be double straight stitches. Tex ?? polyester thread is being used for all seams on the parachute.
+All longitudinal seams between gores will be [flat felled seams](https://www.seamwork.com/sewing-tutorials/sewing-flat-felled-seams). All seams where this is not possible will be double straight stitches. Tex 40 - 70 polyester thread is being used for all seams on the parachute.
+
+This seam was selected because it is a 4 layered seam that encases both raw edges, this makes it quite strong, with seam efficiencies of 90-100%. With tex 40 thread this seam is practically indestructible under my own strength, when the sewing thread has a breaking strength of only 12 N! Seams are cool!
+
 
 ## Shroud Line Attachment
 12 shroud lines need to attach to the parachute for this design. Hollow braided 1.6 mm dyneema line will be used.
