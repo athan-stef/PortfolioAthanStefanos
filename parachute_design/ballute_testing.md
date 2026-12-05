@@ -255,8 +255,11 @@ This section will document the manufacturing methods used to construct the ballu
 ## Seams
 All longitudinal seams between gores will be [flat felled seams](https://www.seamwork.com/sewing-tutorials/sewing-flat-felled-seams). All seams where this is not possible will be double straight stitches. Tex 40 - 70 polyester thread is being used for all seams on the parachute.
 
+<img src="lower_gore_seam.jpg" alt="Flat Felled Seam" height="400">
+
 This seam was selected because it is a 4 layered seam that encases both raw edges, this makes it quite strong, with seam efficiencies of 90-100%. With tex 40 thread this seam is practically indestructible under my own strength, when the sewing thread has a breaking strength of only 12 N! Seams are cool!
 
+<img src="seam_strip.jpg" alt="Seam strength test" height="400">
 
 ## Shroud Line Attachment
 12 shroud lines need to attach to the parachute for this design. Hollow braided 1.6 mm dyneema line will be used.
