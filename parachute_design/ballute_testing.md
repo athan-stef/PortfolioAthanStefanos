@@ -271,13 +271,13 @@ $$
 F_{seam} = k \times F_{thread} \times \omega \times L
 $$
 
-Where $F_{seam}$ is seam strength per 10 mm, $k$ is the 301 lockstitch factor of 1.5, $F_{thread}$ is the thread breaking strength, $\omega$ is stitches per 10 mm, and L is the stitch length. The ballute will experience a drag force of 481.9 N (49.1 kg). This paired with a high factor of safety of 2.5 will result in a required strength of 100 N per shroud line attachment. With a xx N polyester thread, and a 2.6 mm stitch length the required total length of stitches per attachment must be...
+Where $F_{seam}$ is seam strength per 10 mm, $k$ is the 301 lockstitch factor of 1.5, $F_{thread}$ is the thread breaking strength, $\omega$ is stitches per 10 mm, and L is the stitch length. The ballute will experience a drag force of 481.9 N (49.1 kg). This paired with a high factor of safety of 2.5 will result in a required strength of 100 N per shroud line attachment. With a 12 N polyester thread, and a 2.6 mm stitch length the required total length of stitches per attachment must be...
 
 $$
-L = \frac{100}{(1.5)(xx)(3.85)} = 
+L = \frac{100}{(1.5)(12)(3.85)} = 1.45 mm
 $$
 
-This is a throwaway sentence, I know that number up there is gonna be so small, I just can't prove it yet! Once I finish some thread testing this sentence will dissapear, for now the polyester webbing will take some nice looking dimensions that I know will exceed the required strength.
+This is quite small so a 50 mm height box stitch will suffice.
 
 *PENDING*
   
