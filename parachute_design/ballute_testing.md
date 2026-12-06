@@ -255,11 +255,11 @@ This section will document the manufacturing methods used to construct the ballu
 ## Seams
 All longitudinal seams between gores will be [flat felled seams](https://www.seamwork.com/sewing-tutorials/sewing-flat-felled-seams). All seams where this is not possible will be double straight stitches. Tex 40 - 70 polyester thread is being used for all seams on the parachute.
 
-<img src="lower_gore_seam.jpg" alt="Flat Felled Seam" height="400">
+<img src="manufacturing_imgs/lower_gore_seam.jpg" alt="Flat Felled Seam" height="400">
 
 This seam was selected because it is a 4 layered seam that encases both raw edges, this makes it quite strong. It's not abnormal for these seams to be stronger than the surrounding fabric, which makes them ideal for parachutes. With tex 40 thread this seam is practically indestructible under my own strength, seams are cool!
 
-<img src="seam_rip.jpg" alt="Seam strength test" height="400">
+<img src="manufacturing_imgs/seam_rip.jpg" alt="Seam strength test" height="400">
 
 ## Shroud Line Attachment
 12 shroud lines need to attach to the parachute for this design. Hollow braided 1.6 mm dyneema line will be used.
@@ -280,14 +280,14 @@ $$
 This is quite small so a double row of cross stitches will suffice. Below are images of the completed setup.
 
 
-<img src="skirt_sew_rows.jpg" alt="Skirt attachment sewing" height="400">
+<img src="manufacturing_imgs/skirt_sew_rows.jpg" alt="Skirt attachment sewing" height="400">
 
 
-<img src="skirt_tab.jpg" alt="Skirt attachment tab" height="400">
+<img src="manufacturing_imgs/skirt_tab.jpg" alt="Skirt attachment tab" height="400">
 
 The skirt was then hemmed with a strip of polyester webbing.
 
 
-<img src="skirt_hem.jpg" alt="Skirt hem" height="400">
+<img src="manufacturing_imgs/skirt_hem.jpg" alt="Skirt hem" height="400">
   
 
