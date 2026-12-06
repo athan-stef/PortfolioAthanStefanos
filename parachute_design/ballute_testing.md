@@ -277,7 +277,7 @@ $$
 L = \frac{100}{(1.5)(12)(3.85)} = 1.45 mm
 $$
 
-This is quite small so a 50 mm height box stitch will suffice.
+This is quite small so a 60 mm height box stitch will suffice with 25 mm polyester webbing.
 
 *PENDING*
   
