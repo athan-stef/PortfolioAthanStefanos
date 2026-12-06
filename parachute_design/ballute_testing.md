@@ -265,7 +265,7 @@ This seam was selected because it is a 4 layered seam that encases both raw edge
 12 shroud lines need to attach to the parachute for this design. Hollow braided 1.6 mm dyneema line will be used.
 
 ### Attachment to the skirt
-The dyneema line will be zig-zag stitched onto a section of polyester webbing which will be box stitched onto the skirt of the parachute at each seam. The ASTM standard D1683 proposes a formula to estimate the breaking strength of sewn seams for a 301 lockstitch machine. 
+To attach the shroud lines to the skirt they will be looped through 25 mm polyester webbing stitched onto the seams. The ASTM standard D1683 proposes a formula to estimate the breaking strength of sewn seams for a 301 lockstitch machine. 
 
 $$
 F_{seam} = k \times F_{thread} \times \omega \times L
@@ -277,6 +277,12 @@ $$
 L = \frac{100}{(1.5)(12)(3.85)} = 1.45 mm
 $$
 
-This is quite small so a double row of cross stitches will suffice. 25 mm webbing will be sewn as a loop into the canopy which the shroud lines can loop onto.
+This is quite small so a double row of cross stitches will suffice. Below are images of the completed setup.
+
+
+<img src="skirt_.jpg" alt="Skirt attachment sewing" height="400">
+
+
+<img src="seam_rip.jpg" alt="Skirt attachment tab" height="400">
   
 
