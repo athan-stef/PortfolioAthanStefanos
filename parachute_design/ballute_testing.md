@@ -1,24 +1,21 @@
 # Ballute Testing
+The aim of this project is to manufacture a ballute I designed so that I may conduct testing to investigate aerodynamic performance, and inflation behaviour. 
 
-## Running Summary
-This project is to create a scale prototype of a novel parachute design called a Ballute. I have already designed the geometry of the Ballute within my student team, now I set out independently to create an aerodynamically similar prototype suitable for car-tow testing.
+## Table of Contents
+[01 - Brief](#brief)
 
-As of 04/12/2026 the following has been completed.
-- Goals and expectations defined
-- Flow field simulation investigated
-- Prototype sized for Reynold's similarity
-- Fabric porosity investigated
-- Final material selected
-- New dimensionally stable sewing shapes generated
-- Material ammount calculated
-- Design revised to improve airflow
-- Fabric acquired and cut
-- Vent holes hemmed
-- Lower gores sewn
+[02 - Project Goals](#project-goals)
 
-For those that are curious, read onward!
+[03 - Aerodynamic Comparison](#aerodynamic-comparison)
 
-*This section will turn into a detailed abstract once the project is complete*
+[04 - Geometry Sizing](#geometry-sizing)
+
+[05 - Material Selection](#material-selection)
+
+[06 - Airway Improvement](#design-revision-\--airway-improvement)
+
+[07 - Manufacturing](#manufacturing)
+
 ## Brief
 During my time at Monash High Powered Rocketry I designed a high alttitude recovery parachute. This is a novel concept called a Ballute. For more details see the [report section](../ballute.md) I wrote on it. 
 
@@ -28,7 +25,7 @@ The parachute was designed for a 100,000 ft (30 km) rocket. A Ballute was select
 
 Now that I have graduated others will carry on the final manufacturing and testing of the Ballute. I want to manufacture this parachute at home to test it, purely out of curiosity and passion.
 
-## Goals and Expectations
+## Project Goals
 There are a few things I want to get from manufacturing and testing this parachute.
 
 ### Manufacturability 
@@ -37,7 +34,7 @@ Clearly this is a strange parachute, and it will be strange to make. It has been
 ### Behaviour
 The Ballute is a device made for high subsonic and supersonic airflow, so its behaviour in lower speed regimes is of great interest. Companies such as [Copenhagen Sub-orbitals](https://copenhagensuborbitals.com/) have done low speed drop tests and the Ballute performed well, inflating and effectively slowing the payloads descent. Doing further drop tests will validate estimates of inflation pressure at certain flight stages as detailed in the [report](../ballute.md). Additionally, physically verifying the Ballute remains positively pressured at low speeds is a great sanity check for the final stage of descent for this parachute before the main parachute deploys.
 
-## Aerodynamic Conversation?
+## Aerodynamic Comparison
 Before manufacturing the Ballute I'd like to write some qualitative discussion on [CFD](ballute%20CFD%20Validation%20Report) that was conducted for this parachute to better understand the flow characteristics around the parachute. While the simulation could be improved, it will still provide valuable insights. 
 
 The parameters for the below simulation are:
@@ -236,7 +233,7 @@ The target roll of fabric is 150 cm in width, hence the shapes will be laid out 
 |2 x upper gores + |72|
 |6 x vent shroud + 1 x cap|29|
 
-# Design Revision - Airway Improvement
+## Design Revision - Airway Improvement
 
 The former design had the lower gore and burble fence as one continuous piece of fabric, with the upper gore being sewn to the lower gore to form the burble fence. Once fully complete, this would isolate the volume inside the burble fence prohibiting its passive inflation. This layout also needed an additional piece of fabric for the vent shroud which increases complexity and created geometry that would cause significant turbulence at the vents.
 
@@ -249,7 +246,7 @@ This design change makes the upper gore a continuous fabric piece that transitio
 <img src="improved_vent_demo.png" alt="Improved vent design" height="300">
 
 
-# Manufacturing
+## Manufacturing
 This section will document the manufacturing methods used to construct the ballute.
 
 ## Seams
@@ -264,7 +261,6 @@ This seam was selected because it is a 4 layered seam that encases both raw edge
 ## Shroud Line Attachment
 12 shroud lines need to attach to the parachute for this design. Hollow braided 1.6 mm dyneema line will be used.
 
-### Attachment to the skirt
 To attach the shroud lines to the skirt they will be looped through 25 mm polyester webbing stitched onto the seams. The ASTM standard D1683 proposes a formula to estimate the breaking strength of sewn seams for a 301 lockstitch machine. 
 
 $$
