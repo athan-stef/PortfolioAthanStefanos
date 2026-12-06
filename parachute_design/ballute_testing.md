@@ -247,7 +247,9 @@ This design change makes the upper gore a continuous fabric piece that transitio
 
 
 ## Manufacturing
-This section will document the manufacturing methods used to construct the ballute.
+This section will document the manufacturing methods used to construct the ballute. A sketched plan was made to sanity check the process and act as a guideline during construction.
+
+[Sewing Plan](bal_sewing_plan.pdf)
 
 ## Seams
 All longitudinal seams between gores will be [flat felled seams](https://www.seamwork.com/sewing-tutorials/sewing-flat-felled-seams). All seams where this is not possible will be double straight stitches. Tex 40 - 70 polyester thread is being used for all seams on the parachute.
