@@ -280,9 +280,14 @@ $$
 This is quite small so a double row of cross stitches will suffice. Below are images of the completed setup.
 
 
-<img src="skirt_.jpg" alt="Skirt attachment sewing" height="400">
+<img src="skirt_sew_rows.jpg" alt="Skirt attachment sewing" height="400">
 
 
-<img src="seam_rip.jpg" alt="Skirt attachment tab" height="400">
+<img src="skirt_tab.jpg" alt="Skirt attachment tab" height="400">
+
+The skirt was then hemmed with a strip of polyester webbing.
+
+
+<img src="skirt_hem.jpg" alt="Skirt hem" height="400">
   
 
