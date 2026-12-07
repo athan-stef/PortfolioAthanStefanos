@@ -6,15 +6,13 @@ The aim of this project is to manufacture a ballute I designed so that I may con
 
 [02 - Project Goals](#project-goals)
 
-[03 - Aerodynamic Comparison](#aerodynamic-comparison)
+[03 - Geometry Sizing](#geometry-sizing)
 
-[04 - Geometry Sizing](#geometry-sizing)
+[04 - Material Selection](#material-selection)
 
-[05 - Material Selection](#material-selection)
+[05 - Airway Improvement](#design-revision-\--airway-improvement)
 
-[06 - Airway Improvement](#design-revision-\--airway-improvement)
-
-[07 - Manufacturing](#manufacturing)
+[06 - Manufacturing](#manufacturing)
 
 ## Brief
 During my time at Monash High Powered Rocketry I designed a high alttitude recovery parachute. This is a novel concept called a Ballute. For more details see the [report section](../ballute.md) I wrote on it. 
@@ -34,35 +32,10 @@ Clearly this is a strange parachute, and it will be strange to make. It has been
 ### Behaviour
 The Ballute is a device made for high subsonic and supersonic airflow, so its behaviour in lower speed regimes is of great interest. Companies such as [Copenhagen Sub-orbitals](https://copenhagensuborbitals.com/) have done low speed drop tests and the Ballute performed well, inflating and effectively slowing the payloads descent. Doing further drop tests will validate estimates of inflation pressure at certain flight stages as detailed in the [report](../ballute.md). Additionally, physically verifying the Ballute remains positively pressured at low speeds is a great sanity check for the final stage of descent for this parachute before the main parachute deploys.
 
-## Aerodynamic Comparison
-Before manufacturing the Ballute I'd like to write some qualitative discussion on [CFD](ballute%20CFD%20Validation%20Report) that was conducted for this parachute to better understand the flow characteristics around the parachute. While the simulation could be improved, it will still provide valuable insights. 
-
-The parameters for the below simulation are:
-* Airspeed 140 $m\ s^{-1}$
-* Air Density 0.17 $kg\ m^{-3}$
-* Air Dynamic Viscosity  0.00001472 $Pa\ s$ (27 km)
-* Reynolds Number 2,368,682 (Ref length 1.456 m) 
-
-<img src="ballute_vel_CFD.png" alt="Ballute Airflow CFD" height="300">
-
-The rigid-body airflow simulation of the Ballute above, conducted at an airspeed of 129 m/s and an altitude of 27 km, indicates an expected stagnation region along the leading edge of the burble fence, followed by extensive flow separation downstream. This separated flow is the primary mechanism contributing to the Ballute’s aerodynamic drag. The resulting pressure distribution may also influence the Ballute’s structural deformation, causing the forward surface to flex inward while the aft region bulges outward in response to the lower pressures along the sides.
-
-Comparing this to the potential flow around a cylinder (Due to high Re) the similarities are clear. With stagnation regions fore and aft of the parachute and accelerating flow over the burble fence. 
-
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqFnKEyuZHl429ivRcRD5EvWMEQvko3Y0rIXkGOGuapmUb4xLW3Ut3zwt1&s=10" alt="Description of image" height="300">
-
-However the more complex wake characteristics apparent in the CFD simulation are not present for standard cylinder flow. Perhaps looking at a triangular bluff body will reveal the mechanism behind these formations. From a [CFD study on flow fields around equilateral triangles](https://www.tandfonline.com/doi/full/10.1080/19942060.2020.1721332#d1e2168) some further insight can be gained. 
-
-<img src="triangle_CFD.jpg" alt="Triangle Bluff Body CFD" height="400">
-
-We can see here the flow has a significant free shear layer similar to the Ballute where the detached boundary layer from the burble fence creates a harsh gradient between the wake and the free stream. At this point it is wise to mention there is definitely necking in this simulation. The boundaries of the simulation domain are clearly not large enough, the constriction of the flow between the Ballute and the spanwise domain walls are causing artificial acceleration of the flow which may alter pressure and velocity fields.
-
-The flow fields detailed above will be of valuable qualitative insight when testing begins. The comparison to literature confirm the validity of the flow structures seen in the Ballute simulation. 
-
 ## Geometry Sizing
-The rocket has a designed diameter of 1.465 metres for its intended rocket. Creating a smaller test article is less expensive and easier to test. Implementing Reynolds similarity will match the inertia dominated flow of the Ballute in its design case.
+The rocket has a designed diameter of 1.465 metres for its intended rocket. Creating a smaller prototype is less expensive and easier to test. Implementing Reynolds similarity will match the inertially dominated flow of the Ballute in its design case. For the ballutes intended flow conditions the Reynolds number is 2,368,682 (Ref length 1.456 m).
 
-Upon initial iterations not documented here, it seems the parachute needs to be quite large to match the Reynolds number without requiring a ridiculous airspeed. Drop testing will not be feasible as the airspeed requirements are too large. As a matter of fact, I am legally bound to 100 km/h on Victorian roads so unless I find a private runway, I am also restricted by testing speeds. It would have been nice to control the diameter over the airspeed but it appears for this high Reynolds number, the road laws will be the limiting factor.
+This Reynolds number imposes restrictions on both airspeed and prototype size which are the two variables I have control over. As a matter of fact, the largest restriction on this project is the Victorian government and their pesky 100 km/h speed limits! So, unless I can get access to a private runway, this design will have to be tailored for 100 km/h airflow.
 
 $$
 L = \frac{Re \mu}{\rho V} = 1.158 m
